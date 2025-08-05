@@ -1,0 +1,2 @@
+member = ['Tanaka', 'Suzuki', 'Sato']
+print(member)
